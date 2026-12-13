@@ -36,9 +36,3 @@
 - 源码仓库：[LingYi-MB](https://github.com/10Y-LYY/LingYi-MB) · [MB-Link SDK](https://github.com/10Y-LYY/MB-Link-SDK)
 - 官网与下载：[10y-lyy.link](https://www.10y-lyy.link) · [下载中心](https://10y-lyy.link/download.html)
 - 三个版本可并存安装：stable `v4.2.7` · preview `v4.2.7-preview` · devtest `v4.2.7-dev`
-
-## 🛠 Tech Stack
-
-![Tech stack](https://skillicons.dev/icons?i=kotlin,android,linux,git,github&perline=12)
-
-**Android**：Kotlin · Material 3 · USB CDC · BLE · MicroPython　**Systems**：Linux · 驱动与固件　**Collaboration**：GitHub Issues · MIT License
